@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+backup*
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.xlsx
+*.XLSX
+*.pdf
+*.csv
+*.zip
