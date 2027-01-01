@@ -1,0 +1,16 @@
+api.yourcompany.in {
+    # From the internet only sending is possible. Reading works on the server itself.
+    @send {
+        method POST
+        path /api/v1/weighments
+    }
+    handle @send {
+        request_body {
+            max_size 5MB
+        }
+        reverse_proxy 127.0.0.1:8100
+    }
+    handle {
+        respond 404
+    }
+}
